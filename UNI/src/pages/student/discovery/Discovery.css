@@ -1,0 +1,455 @@
+
+/* ================================
+   DISCOVERY PAGE
+================================ */
+
+.discovery-page {
+  width: 100%;
+  color: #14213d;
+}
+
+/* PAGE HEADER */
+
+.discovery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.discovery-label {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.discovery-header h2 {
+  font-size: 27px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.discovery-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+/* PROJECT FORM CARD */
+
+.discovery-form-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* FORM HEADER */
+
+.discovery-form-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 22px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.discovery-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.discovery-form-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 5px;
+  color: #14213d;
+}
+
+.discovery-form-header p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* FORM LABELS */
+
+.discovery-form-card .form-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+  color: #334155;
+}
+
+/* INPUTS */
+
+.discovery-form-card .form-control,
+.discovery-form-card .form-select {
+  min-height: 46px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: none;
+  color: #334155;
+}
+
+.discovery-form-card textarea.form-control {
+  min-height: auto;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.discovery-form-card .form-control:focus,
+.discovery-form-card .form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-help {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* SKILLS */
+
+.required-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 15px;
+}
+
+.required-skill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.required-skill button {
+  border: none;
+  background: transparent;
+  color: #1d4ed8;
+  font-size: 17px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.skill-input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.skill-input-area .form-control {
+  flex: 1;
+}
+
+.skill-input-area button {
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* ================================
+   FIND MATCHING TEAMS BUTTON
+================================ */
+
+.discovery-submit {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background: #2563eb;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discovery-submit:hover {
+  background: #1d4ed8;
+  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.2);
+  transform: translateY(-2px);
+}
+
+.discovery-submit:active {
+  transform: translateY(0);
+}
+
+.discovery-submit i {
+  font-size: 16px;
+}
+
+/* ================================
+   MATCHING RESULTS
+================================ */
+
+.matching-results {
+  margin-top: 35px;
+}
+
+.matching-results-heading {
+  margin-bottom: 20px;
+}
+
+.matching-results-heading h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #172554;
+}
+
+.matching-results-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* PROJECT SUMMARY */
+
+.matching-project-summary {
+  background: #eef4ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+}
+
+.matching-project-summary h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.matching-project-summary p {
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* TEAMS GRID */
+
+.matching-teams-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* TEAM CARD */
+
+.matching-team-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.3s ease;
+}
+
+.matching-team-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+/* TEAM HEADER */
+
+.matching-team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.matching-team-header h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #172554;
+  margin: 0;
+}
+
+.matching-team-header p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 5px 0 0;
+}
+
+.matching-team-header i {
+  font-size: 25px;
+  color: #2563eb;
+}
+
+/* STUDENT DETAILS */
+
+.matching-student {
+  display: flex;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.student-avatar {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+/* STUDENT INFORMATION */
+
+.matching-student-info {
+  min-width: 0;
+}
+
+.matching-student-info h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: #14213d;
+}
+
+.matching-student-info p {
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+/* STUDENT SKILLS */
+
+.matching-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.matching-skills span {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 5px 9px;
+  border-radius: 15px;
+  font-size: 11px;
+}
+
+.matching-skills span.matched-skill {
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 600;
+}
+
+.matching-student-info small {
+  color: #2563eb;
+  font-size: 11px;
+}
+
+/* CHOOSE TEAM BUTTON */
+
+.choose-team-btn {
+  width: 100%;
+  border: none;
+  background: #1d4ed8;
+  color: #ffffff;
+  padding: 11px;
+  border-radius: 7px;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.choose-team-btn:hover {
+  background: #1e40af;
+}
+
+.choose-team-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* EMPTY RESULTS */
+
+.no-matching-students {
+  color: #64748b;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+/* TEAM SELECTION MESSAGE */
+
+.team-selection-message {
+  margin-top: 20px;
+  padding: 15px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.team-selection-message i {
+  margin-right: 8px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+  .discovery-form-card {
+    padding: 20px;
+  }
+
+  .discovery-header h2 {
+    font-size: 23px;
+  }
+
+  .matching-teams-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .discovery-form-card {
+    padding: 16px;
+  }
+
+  .skill-input-area {
+    flex-direction: column;
+  }
+
+  .skill-input-area button {
+    width: 100%;
+  }
+}
